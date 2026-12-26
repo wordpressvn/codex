@@ -7,7 +7,7 @@ clip=cache/$key.mp4
 if [[ ! -s $clip ]] || ! sha256sum -c "$clip.sha"; then
  echo MISS "$key"
  blender -b -t 3 --python-exit-code 1 -P art.py
- node_modules/.bin/remotion render scene.jsx Orbit "cache/$key.tmp.mp4" --browser-executable=/usr/bin/chromium --gl=swiftshader --concurrency=2 --overwrite
+ node_modules/.bin/remotion render scene.jsx Orbit "cache/$key.tmp.mp4" --browser-executable=/usr/bin/chromium --gl=swangle --concurrency=2 --overwrite
  mv "cache/$key.tmp.mp4" "$clip"
  sha256sum "$clip" > "$clip.sha"
 else
