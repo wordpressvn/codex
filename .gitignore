@@ -1,0 +1,9 @@
+*
+!README.md
+!AGENTS.md
+!.gitignore
+!package*.json
+!requirements.txt
+!*.sh
+!*.py
+!*.jsx
