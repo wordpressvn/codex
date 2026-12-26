@@ -1,0 +1,18 @@
+{
+  "schema": "openframe-story",
+  "title": "Portable restore smoke",
+  "aspect_ratio": "16:9",
+  "voice_id": "Hải Đăng",
+  "speed": 1,
+  "scenes": [
+    {
+      "narration": "Đây là mô hình vệ tinh được dựng bằng công nghệ ba chiều.",
+      "duration_seconds": 5,
+      "motion": {
+        "type": "three_satellite_glb",
+        "title": "Remotion portable",
+        "subtitle": "Kiểm tra khôi phục toàn bộ công cụ"
+      }
+    }
+  ]
+}

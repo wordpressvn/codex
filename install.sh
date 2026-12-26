@@ -1,9 +1,6 @@
+#!/usr/bin/env bash
 set -euo pipefail
-cd "$(dirname "$0")"
-source env.sh
-for bin in node uv ffmpeg ffprobe chromium blender; do command -v "$bin"; done
-npm ci --prefer-offline --no-audit --no-fund
-if [ ! -x .venv/bin/python ]; then uv venv --python 3.12 .venv; fi
-uv pip sync requirements.txt
-uv pip check
-.venv/bin/python -c 'import faster_whisper,vieneu,espeakng_loader'
+HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+command -v python3 >/dev/null || { echo 'Host Python 3.8+ is required for bootstrap.' >&2; exit 2; }
+if [[ $# -eq 0 ]]; then set -- install; fi
+exec python3 "$HERE/installer.py" "$@"

@@ -1,0 +1,120 @@
+{
+  "system-tools": {
+    "sha256": "ab96ca5d944f0583da59ebd2d3ad59e164b32726ce0202d227ca6e57bb24282a",
+    "size_bytes": 348988463,
+    "parts": [
+      {
+        "filename": "remotion-v4-system-tools.tar.gz.part-00",
+        "sha256": "fe15f3e6bfe1ddc0bc1577fb3b886e4b2c75c2083f9087c2e189b528300feb2d",
+        "size_bytes": 188743680,
+        "library_file_id": "libfile_a122e9a8880c819195e4666922120b71",
+        "file_id": "file_00000000028092099991a408b4986826",
+        "version": 0
+      },
+      {
+        "filename": "remotion-v4-system-tools.tar.gz.part-01",
+        "sha256": "3e75ab860401951763224577e555a6fcdb886c3818509c36f53f86bce817ddbc",
+        "size_bytes": 160244783,
+        "library_file_id": "libfile_00316fe72bc88191b55c8f6a32dae9bb",
+        "file_id": "file_00000000708c9209bad11fac7ba67222",
+        "version": 0
+      }
+    ]
+  },
+  "core": {
+    "sha256": "f26293c4f12fb39105c4c6cefe42737231843f541fa9390b29c43a1eb1ff312c",
+    "size_bytes": 213027170,
+    "parts": [
+      {
+        "filename": "remotion-v4-core.tar.gz.part-00",
+        "size_bytes": 188743680,
+        "sha256": "49d7d5a5d26abff91ad54851489a12337719643478b538d94c70943c0a0cf713",
+        "library_file_id": "libfile_a279e96064ac8191a9b673b110296b8b",
+        "file_id": "file_000000001e849209b5b4d8f1c9d272cd",
+        "version": 0
+      },
+      {
+        "filename": "remotion-v4-core.tar.gz.part-01",
+        "size_bytes": 24283490,
+        "sha256": "7a0c7a177c08c8ef4acbc5aa6a30347a3b03fdde5a4ce195ab6cf64bfd580d3b",
+        "library_file_id": "libfile_595d44aebe6481918baee9f965a27037",
+        "file_id": "file_0000000013609209abeb2fc8defbc8c6",
+        "version": 0
+      }
+    ]
+  },
+  "python": {
+    "sha256": "244230b7e9558ae4ae11dff831bf0c11667b05f75d0919146c00b0e49b488fd7",
+    "size_bytes": 347739955,
+    "parts": [
+      {
+        "filename": "remotion-v4-python.tar.gz.part-00",
+        "size_bytes": 188743680,
+        "sha256": "ef0ffcb2cf5fa3d3aaadf2fc6a87db4ecd167fe4cd1155fd98817fab22bd3399",
+        "library_file_id": "libfile_407faa02c5f08191aec1330adef8661a",
+        "file_id": "file_00000000b1bc920989813cd03ebabd9d",
+        "version": 0
+      },
+      {
+        "filename": "remotion-v4-python.tar.gz.part-01",
+        "size_bytes": 158996275,
+        "sha256": "ea5290d75c38a7566718387b435019aaba598e7b3b0b3d2f0d72a5f8593dfa6a",
+        "library_file_id": "libfile_93e4921834bc819193c5c2d8e87d65b0",
+        "file_id": "file_000000004ba09209be9717adab15dfa6",
+        "version": 0
+      }
+    ]
+  },
+  "voice-model": {
+    "sha256": "fcb475d8037648db69b6fbeb29bcf22360ad80c99756e53710d31657f09f69c7",
+    "size_bytes": 357688554,
+    "parts": [
+      {
+        "filename": "remotion-v4-voice-model.tar.gz.part-00",
+        "size_bytes": 188743680,
+        "sha256": "c75ca0a053de7c5d3637489c666d750782f42095517d3cecdde83edb695e4aa3",
+        "library_file_id": "libfile_1d5c4c5e8e9c8191b24a86266b2e9ba0",
+        "file_id": "file_00000000c24c9209ae4590f4a39afb87",
+        "version": 0
+      },
+      {
+        "filename": "remotion-v4-voice-model.tar.gz.part-01",
+        "size_bytes": 168944874,
+        "sha256": "d33092c0f9c023b8f00f54a95d80f44dd74ad5b2004a52a082d1f4ef26d23144",
+        "library_file_id": "libfile_2187fd138f8881919b1476d58c92b54e",
+        "file_id": "file_0000000016d092098ca8cf65cac6e707",
+        "version": 0
+      }
+    ]
+  },
+  "whisper-small": {
+    "sha256": "8c6526bb844dfeac37ac4f261833a125a2b96439cb88ad7089e1d97470bd6767",
+    "size_bytes": 447701434,
+    "parts": [
+      {
+        "filename": "remotion-v4-whisper-small.tar.gz.part-00",
+        "size_bytes": 188743680,
+        "sha256": "78d3955199d14ea9578cdcd8ab89e2bf9ab63caa605ba7d281959dba34a13ba3",
+        "library_file_id": "libfile_eec9b4b03e0481919a48b6b3c0398f05",
+        "file_id": "file_00000000612c9209a2262ab379711a67",
+        "version": 0
+      },
+      {
+        "filename": "remotion-v4-whisper-small.tar.gz.part-01",
+        "size_bytes": 188743680,
+        "sha256": "eb4909ba0f85b14480f7ac9cb2fa7d1fcc3eaf29da2bb1bc30bd17b41c9c183f",
+        "library_file_id": "libfile_c3e757287a488191897baa2870d80555",
+        "file_id": "file_0000000012c492099681b8b69f19ec24",
+        "version": 0
+      },
+      {
+        "filename": "remotion-v4-whisper-small.tar.gz.part-02",
+        "size_bytes": 70214074,
+        "sha256": "234bc75a7274896645326ce2ba13ca295a554fcad873261d572628facf55fb35",
+        "library_file_id": "libfile_c122f1f037b081919f207d384278e893",
+        "file_id": "file_00000000a780920995f99fbc1705a7df",
+        "version": 0
+      }
+    ]
+  }
+}

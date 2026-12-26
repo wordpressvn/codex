@@ -1,0 +1,2 @@
+# Start skill
+From the kit directory run `bash install.sh doctor`. If it fails, report the exact reason and stop; don't reinstall packages. If the installation has never been tested, run `bash install.sh` once with the authorized backup parts. For a render, use the existing render or batch CLI; no new services or server needed. Prefer same workspace for repeated jobs and save the outputs. No outbound network is required by the renderer.
